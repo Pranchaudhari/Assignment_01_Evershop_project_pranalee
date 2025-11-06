@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 
 test("Check and Uncheck Checkboxes", async ({ page }) => {
-  await page.goto("http://localhost:4000/gajanan.html");
+  await page.goto("http://localhost:4000/Pranalee.html");
   await page.getByLabel("Active").nth(1).check();
   await page.getByLabel("Inactive").check();
   await page.getByLabel("Pending").check();

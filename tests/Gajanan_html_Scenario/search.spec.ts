@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test.describe("Search", () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto("http://localhost:4000/gajanan.html");
+    await page.goto("http://localhost:4000/Pranalee.html");
   });
 
   test("Filter table rows using search box", async ({ page }) => {

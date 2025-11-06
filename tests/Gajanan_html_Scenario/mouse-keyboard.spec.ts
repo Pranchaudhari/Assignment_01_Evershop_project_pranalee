@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test.describe("Mouse & Keyboard Events", () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto("http://localhost:4000/gajanan.html");
+    await page.goto("http://localhost:4000/Pranalee.html");
   });
 
   test("Hover displays tooltip", async ({ page }) => {

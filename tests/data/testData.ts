@@ -1,7 +1,7 @@
 export const testData = {
   user: {
-    name: "Gajanan Bhange",
-    email: "gajanan@example.com",
+    name: "Pranalee Bhange",
+    email: "pranalee@example.com",
     password: "Gatha1013@",
   },
   admin: {

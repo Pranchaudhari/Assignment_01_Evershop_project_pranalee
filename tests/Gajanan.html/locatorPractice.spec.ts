@@ -2,9 +2,9 @@ import { test, expect } from '@playwright/test';
 import * as path from 'path';
 
 
-test.describe('Playwright gajanan Practice Tests', () => {
+test.describe('Playwright Pranalee Practice Tests', () => {
 
-const baseURL = 'http://localhost:4000/gajanan.html';   
+const baseURL = 'http://localhost:4000/Pranalee.html';   
 
 test.beforeEach(async ({ page }) => {
   await page.goto(baseURL);

@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 test("Handle keyboard events and interactions", async ({ page }) => {
-  await page.goto("http://localhost:4000/gajanan.html");
+  await page.goto("http://localhost:4000/Pranalee.html");
 
   // 1. Hover test
   await page.getByTestId("hover-target").hover();

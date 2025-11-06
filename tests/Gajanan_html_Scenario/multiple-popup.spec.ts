@@ -1,7 +1,7 @@
 import test, { expect } from "@playwright/test";
 
 test("multiple popup handling ", async ({ page }) => {
-  await page.goto("http://localhost:4000/gajanan.html");
+  await page.goto("http://localhost:4000/Pranalee.html");
   const [popup1] = await Promise.all([
     page.waitForEvent("popup"),
     page.click("#popup1Btn"),
@@ -19,6 +19,6 @@ test("multiple popup handling ", async ({ page }) => {
   console.log("✅ Popup2 URL:", await popup2.url());
 
   // Example interaction inside popup2
-  await popup2.locator("#searchInput").fill("Gajanan");
+  await popup2.locator("#searchInput").fill("Pranalee");
   await popup2.locator("button[type='submit']").click();
 });

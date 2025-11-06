@@ -13,7 +13,7 @@ age1 = 4;
 age1 = age1 + age3;
 
 console.log(age1); // Output: 8.123
-let fullName: string = "Gajanan";
+let fullName: string = "Pranalee";
 console.log(fullName); // (2)
 fullName = "Bhnage";
 console.log(fullName); // (6)

@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 test("Handle datalist dropdown", async ({ page }) => {
-await page.goto("http://localhost:4000/gajanan.html");
+await page.goto("http://localhost:4000/Pranalee.html");
 
 
   // Step 1: Get all options inside datalist

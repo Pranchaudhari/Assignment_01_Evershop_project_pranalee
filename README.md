@@ -1,6 +1,6 @@
 🚀 Playwright Automation Framework
 
-Author: Gajanan Vilas Bhange
+Author: Pranalee Dileep Chaudhari
 
 https://img.shields.io/badge/Playwright-1.54.2-2EA44F?style=for-the-badge&logo=playwright
 https://img.shields.io/badge/TypeScript-5.9.2-3178C6?style=for-the-badge&logo=typescript
@@ -316,5 +316,5 @@ npm run code:lint
 
 Lint TypeScript files
 
-Author: Gajanan Vilas Bhange
+Author: Pranalee Dileep Chaudhari
 

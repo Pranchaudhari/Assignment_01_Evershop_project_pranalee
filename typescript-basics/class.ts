@@ -14,5 +14,5 @@ class Student {
     console.log(`Name: ${this.name},  Age: ${this.age}`);
   }
 }
-const s = new Student("Gajanan", 29);
+const s = new Student("Pranalee", 29);
 s.displayInfo();

@@ -57,7 +57,7 @@ class CurrentAccount extends BankUser {
 }
 
 
-const savings = new SavingsAccount("STATE BANK OF INDIA", "Gajanan", 5000);
+const savings = new SavingsAccount("STATE BANK OF INDIA", "Pranalee", 5000);
 savings.showBalance();
 savings.deposit(2000);
 savings.addInterest(5);

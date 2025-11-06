@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test("Handle Shadow DOM input and button", async ({ page }) => {
   // Load your HTML file
-  await page.goto("http://localhost:4000/gajanan.html");
+  await page.goto("http://localhost:4000/Pranalee.html");
 
   // Step 1: Type into shadow input
   const shadowInput = page.locator("#shadow-host").locator("#shadowInput");

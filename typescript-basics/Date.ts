@@ -12,7 +12,7 @@ englishDate : function():string{
   }
 
 }
-const Name="gajanan"
+const Name="Pranalee"
  const DateNow= Date.now();
  const domain="@example.com";
 //const englishDate = `${dates.date}/${dates.month}/${dates.year}`;

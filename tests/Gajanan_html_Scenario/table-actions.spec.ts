@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 test("Edit / Delete / Details in table", async ({ page }) => {
-  await page.goto("http://localhost:4000/gajanan.html");
+  await page.goto("http://localhost:4000/Pranalee.html");
 
   // Expand details for row 1
   await page.click('[data-testid="details-1"]');
